@@ -1,0 +1,59 @@
+# codebase | 2 files | 2026-07-11 17:37:04
+
+// index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    </style>
+</head>
+<body>
+    <h1 id="h1-text">Welcome to Web Advanced Class</h1>
+    <h2 id="h2-test">My address: <span id="spanning"></span></h2>
+    <h2 id="h2-Text">My age: <span id="spamming"></span></h2>
+    <h2 id="h2-text">My gpa: <span id="scanning"></span> </h2>
+    <script>
+        //Variable in Programming
+        console.log("Hello Javascript!!!")
+        console.log("Today I will learn about varibale in JS")
+        let name = "Yurie"
+        let age = 16
+        let address = "Ecopark"
+        let gpa = 8.0
+        console.log("Hello " + name)
+        console.log("I am " + age)
+        console.log("I am at " + address)
+        console.log(gpa)
+        document.getElementById("h1-text").innerText = name
+        document.getElementById("spanning").innerText = address
+        document.getElementById("spamming").innerText = age
+        document.getElementById("scanning").innerText = gpa
+        //Calculate in Programming
+        let a = 10
+        let b = 10
+        let c = "10"
+        // +, -, /, *, %,//
+        console.log(a + c)
+        console.log(a / b)
+        console.log(a * b)
+        console.log(10 % 3)
+        console.log(10 / 3)
+    </script>
+</body>
+</html>
+
+// indextest.html
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body></body>
+  <script></script>
+</html>
+
